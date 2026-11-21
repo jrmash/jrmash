@@ -14,7 +14,7 @@ I'm currently a Principal DevOps Engineer at <a href="https://tebra.com">Tebra</
 <td valign="top">
 <div align="center">
   <h3>Cloud Services</h3>
-  <a href="https://aws.amazon.com/" target="_blank"><img height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/amazonwebservices/amazonwebservices-original-wordmark.svg"/></a>
+  <a href="https://aws.amazon.com/" target="_blank"><img height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/amazonwebservices/amazonwebservices-original.svg"/></a>
   <a href="https://azure.microsoft.com/en-us/" target="_blank"><img height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/azure/azure-original.svg"/></a>
   <a href="https://cloud.google.com/" target="_blank"><img height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/googlecloud/googlecloud-original.svg"/></a>
   <a href="https://cloudflare.com/" target="_blank"><img height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cloudflare/cloudflare-original.svg"/></a>
