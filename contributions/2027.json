@@ -1,0 +1,23 @@
+{
+  "user": {
+    "contributionsCollection": {
+      "contributionCalendar": {
+        "totalContributions": 5,
+        "weeks": [
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 5,
+                "date": "2027-01-01"
+              },
+              {
+                "contributionCount": 0,
+                "date": "2027-01-02"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  }
+}
